@@ -1,4 +1,4 @@
-# Shopping online project
+# Online shopping project
 
 ### For learning purposes only.
 
